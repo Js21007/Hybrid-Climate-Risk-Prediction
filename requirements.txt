@@ -1,0 +1,9 @@
+numpy
+pandas
+torch
+torch-geometric
+tensorflow
+gradio
+requests
+scikit-learn
+matplotlib
