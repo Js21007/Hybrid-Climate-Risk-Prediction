@@ -60,7 +60,6 @@ Indian states are modeled as graph nodes with neighboring-state edges to capture
 
 ## 📷 Dashboard Preview
 
-(Add screenshots here)
 
 ---
 
